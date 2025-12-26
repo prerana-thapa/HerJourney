@@ -93,6 +93,7 @@
             android:background="@drawable/login_btn_bg"
             android:clickable="true"
             android:focusable="true"/>
+        hello
 
 
     </LinearLayout>
