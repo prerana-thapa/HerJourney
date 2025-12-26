@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">HerJourney</string>
+    <string name="freshworks">freshworks</string>
+    <string name="login">LOGIN</string>
+    <string name="username">Username</string>
+    <string name="sign_up">SIGN UP</string>
+</resources>
